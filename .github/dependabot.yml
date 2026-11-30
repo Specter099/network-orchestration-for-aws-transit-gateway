@@ -1,0 +1,22 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /source/lambda
+    schedule:
+      interval: weekly
+  - package-ecosystem: npm
+    directory: /source/ui
+    schedule:
+      interval: weekly
+  - package-ecosystem: npm
+    directory: /source/cognito-trigger
+    schedule:
+      interval: weekly
+  - package-ecosystem: npm
+    directory: /deployment/manifest-generator
+    schedule:
+      interval: weekly
